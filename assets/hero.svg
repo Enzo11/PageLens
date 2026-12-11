@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">PAGELENS</title><desc id="d">A privacy-first browser extension for inspecting websites, repositories and software packages.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d19"/><stop offset="1" stop-color="#17172e"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+ <radialGradient id="orb"><stop stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<circle cx="1000" cy="130" r="250" fill="url(#orb)"/>
+<g stroke="#94a3b8" stroke-opacity=".12" fill="none">
+ <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+ <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".75">
+ <path d="M720 230C820 40 900 260 1010 80S1120 170 1200 55" stroke-dasharray="8 12"><animate attributeName="stroke-dashoffset" values="0;-80" dur="7s" repeatCount="indefinite"/></path>
+ <circle cx="950" cy="140" r="76"><animate attributeName="r" values="68;88;68" dur="6s" repeatCount="indefinite"/></circle>
+ <circle cx="950" cy="140" r="118" opacity=".45"><animate attributeName="r" values="118;138;118" dur="8s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#22d3ee"><circle cx="800" cy="80" r="4"><animate attributeName="cy" values="80;95;80" dur="4s" repeatCount="indefinite"/></circle><circle cx="1090" cy="230" r="5"><animate attributeName="r" values="5;8;5" dur="5s" repeatCount="indefinite"/></circle></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="78" y="95" fill="#22d3ee" font-size="15" letter-spacing="4" font-weight="700">SEE THE QUALITY BEHIND THE PAGE</text>
+ <text x="74" y="172" fill="#f8fafc" font-size="58" font-weight="800" letter-spacing="-1">PAGELENS</text>
+ <rect x="80" y="198" width="90" height="4" rx="2" fill="url(#line)"/>
+ <text x="80" y="238" fill="#cbd5e1" font-size="17">A privacy-first browser extension for inspecting websites, repositories and sof…</text>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#94a3b8" stroke-opacity=".25"/>
+</svg>
